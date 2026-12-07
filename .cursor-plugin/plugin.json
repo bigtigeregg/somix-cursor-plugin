@@ -1,0 +1,33 @@
+{
+  "name": "somix",
+  "displayName": "Somix",
+  "version": "1.0.0",
+  "description": "Create and publish on-brand social media content for your business. Draft posts from your own photos or with AI, and publish only what you approve.",
+  "author": {
+    "name": "Mixture LLC",
+    "email": "hi@somix.ai"
+  },
+  "publisher": "Mixture LLC",
+  "homepage": "https://somix.ai",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "somix",
+    "social media",
+    "content creation",
+    "marketing",
+    "publishing",
+    "scheduling",
+    "instagram",
+    "small business",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "somix",
+    "social-media",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
