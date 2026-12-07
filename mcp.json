@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "somix": {
+      "type": "http",
+      "url": "https://api.somix.ai/mcp",
+      "placement": "server"
+    }
+  }
+}
